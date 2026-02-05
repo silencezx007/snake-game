@@ -1,37 +1,34 @@
-# My OpenCode Projects
+# 贪吃蛇游戏完成！
 
-这是用 OpenCode AI 助手开发的代码仓库。
+**状态**：✅ 已完成
 
-## 项目列表
+## 完成内容
+- ✅ HTML5 Canvas 贪吃蛇游戏
+- ✅ 完整游戏逻辑 + 得分系统
+- ✅ 响应式设计
+- ✅ 键盘控制 + 开始/暂停功能
+- ✅ Git 本地提交
 
-- [项目名称] - [描述]
+## 待完成
+- ⏳ GitHub 仓库创建 + 推送
+- ⏳ Vercel 部署
 
-## 工具
+---
 
-- **OpenCode**: AI 代码助手
-- **小撒**: 你的 AI 助手
-
-## 开始
-
-```bash
-# 克隆项目
-git clone <repo-url>
-
-# 进入目录
-cd myopencode
-
-# 安装依赖
-npm install / pip install / go mod tidy
+## Git 提交记录
+```
+[master 1861433] 🎉 贪吃蛇游戏 v1.0
+ 4 files changed, 631 insertions(+)
 ```
 
-## 贡献
+## GitHub 推送命令
+```bash
+cd /mnt/d/myopencode
+git remote add origin https://github.com/您的用户名/snake-game.git
+git push -u origin master
+```
 
-1. Fork 本仓库
-2. 创建分支 (`git checkout -b feature/xxx`)
-3. 提交改动 (`git commit -m "feat: xxx"`)
-4. 推送到分支 (`git push origin feature/xxx`)
-5. 创建 Pull Request
-
-## License
-
-MIT
+## 今日学习总结
+- ✅ OpenCode + GitHub + Vercel 完整 Workflow
+- ✅ 贪吃蛇游戏开发全流程
+- ✅ 本地 Git 操作
